@@ -1,0 +1,55 @@
+/* Volunteer Hero Section */
+.volunteer-hero {
+    background: linear-gradient(rgba(106, 13, 173, 0.6), rgba(106, 13, 173, 0.6)), url('volunteer-bg.jpg') center/cover no-repeat;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 70vh;
+    padding: 0 20px;
+}
+
+.volunteer-hero .hero-content h1 {
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+
+.volunteer-hero .hero-content p {
+    font-size: 1.3em;
+    margin-bottom: 30px;
+}
+
+.volunteer-hero .hero-content button {
+    background-color: #fff;
+    color: #6a0dad;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.volunteer-hero .hero-content button:hover {
+    background-color: #e0d0ff;
+}
+
+/* Info Section */
+.info-section {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.info-section h2 {
+    color: #6a0dad;
+    font-size: 2.2em;
+    margin-bottom: 20px;
+}
+
+.info-section p {
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 1.1em;
+}

@@ -1,0 +1,79 @@
+/* Hero Section: center content horizontally and vertically */
+.about-hero {
+    background: linear-gradient(rgba(106, 13, 173, 0.6), rgba(106, 13, 173, 0.6)), url('about-bg.jpg') center/cover no-repeat;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* vertical center */
+    align-items: center;     /* horizontal center */
+    text-align: center;
+    height: 80vh;            /* makes hero tall enough to center vertically */
+    padding: 0 20px;
+}
+
+.about-hero .hero-content h1,
+.about-hero .hero-content p,
+.about-hero .hero-content button {
+    margin: 10px 0;
+}
+
+/* Team Section: center cards content */
+.team-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* center all content horizontally */
+    justify-content: center; /* center vertically if needed */
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.team-section h2 {
+    color: #6a0dad;
+    font-size: 2.2em;
+    margin-bottom: 40px;
+}
+
+/* Cards layout */
+.team-cards {
+    display: flex;
+    justify-content: center;
+    align-items: center; /* center vertically if cards wrap */
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* Each card: center text and image */
+.team-cards .card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;  /* horizontal center */
+    text-align: center;
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    width: 250px;
+    transition: transform 0.3s;
+}
+
+.team-cards .card:hover {
+    transform: translateY(-10px);
+}
+
+.team-cards .card img {
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.team-cards .card h3 {
+    margin-bottom: 10px;
+    color: #6a0dad;
+}
+
+.team-cards .card p {
+    font-size: 1em;
+    color: #333;
+}
